@@ -252,18 +252,6 @@ Completing a run disables manual submission until the experiment is restarted.
 3. `npm test`
 4. `npm run build`
 
-## Publishing to GitHub
-
-The repository is self-contained. If you are creating a fresh remote:
-
-```bash
-git remote add origin https://github.com/<your-account>/titration-chronicles.git
-git push -u origin main
-```
-
-Suggested repository description: *A cinematic 3D chemistry lab with a deterministic
-safety rule engine and a dual-mode AI lab partner.*
-
 ## Provenance
 
 This project was made with **deepseek-flash version 1017**.
